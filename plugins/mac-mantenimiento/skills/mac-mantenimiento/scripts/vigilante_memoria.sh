@@ -13,7 +13,7 @@ DISCO=$(df /System/Volumes/Data | awk 'NR==2{gsub("%","",$5); print $5}')
 TOP=$(ps -Aceo rss,comm -m | awk 'NR==2{printf "%s (%.1f GB)", substr($0,index($0,$2)), $1/1048576}')
 
 UMBRAL_DIAS="${UMBRAL_DIAS_ENCENDIDO:-7}"
-DIAS=$(( ( $(date +%s) - $(sysctl -n kern.boottime | sed 's/.*sec = \([0-9]*\).*/\1/') ) / 86400 ))
+DIAS=$(( ( $(date +%s) - $(sysctl -n kern.boottime | sed 's/^{ sec = \([0-9]*\),.*/\1/') ) / 86400 ))
 
 AVISO=""
 [ "${SWAP:-0}" -gt "$UMBRAL_SWAP_MB" ] && AVISO="Memoria al limite: ${SWAP} MB en swap. Mayor consumo: ${TOP}."
