@@ -7,7 +7,7 @@ que la persona decida.**
 | Plugin | Sistema | Qué hace |
 |---|---|---|
 | `win-tuneup` | Windows | Diagnóstico y optimización de rendimiento con disco mecánico (HDD): agentes, `/diagnostico-pc`, `/monitor-disco` y scripts PowerShell reversibles |
-| `mac-mantenimiento` | macOS | Diagnóstico de rendimiento, espacio rápido, duplicados por contenido, consolidación entre discos, adelgazado de `.ai`/PDF/PSD, organización de fotos y vídeo |
+| `mac-mantenimiento` | macOS | Diagnóstico de rendimiento, espacio rápido, duplicados por contenido, consolidación entre discos, adelgazado de `.ai`/PDF/PSD, organización de fotos y vídeo, diagnóstico de Wi-Fi y AirDrop |
 
 ## Instalar en Windows
 
@@ -43,6 +43,7 @@ Basta con describir el problema; la skill se activa sola:
 - "busca duplicados entre estas dos carpetas"
 - "adelgaza esta carpeta de cliente cerrado"
 - "ordena estas fotos por año y mes"
+- "el Wi-Fi se cae cuando uso AirDrop"
 
 ## Actualizar
 
