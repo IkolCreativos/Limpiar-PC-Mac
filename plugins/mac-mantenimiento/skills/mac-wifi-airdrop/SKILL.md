@@ -51,5 +51,18 @@ iMac19,1, macOS 15.8.3, chip BCM4364. Al enviar por AirDrop del iPhone al iMac:
 `BCMWLAN Chip Trap~Type=4,PC=0x1A9D85,LR=0x1D0737`. El envío a un MacBook
 funcionaba y los demás equipos seguían con red. Hubo más
 bloqueos del mismo tipo después (49 en total en una consulta posterior; el
-último a las 10:56:33). **Causa sin determinar**
-(firmware/driver o hardware): pendientes los pasos 1 a 5.
+último a las 10:56:33).
+
+Seguimiento del mismo día:
+
+- Tras apagar el equipo y reiniciar la NVRAM (según la persona usuaria; los logs
+  no lo confirman), la prueba de las 12:21 volvió a fallar: 10 bloqueos entre
+  12:21:43 y 12:22:46, con la misma firma. No consta que se desconectara la
+  corriente 30 s.
+- Tras actualizar el software del iPhone (versión no anotada), un envío por
+  AirDrop al iMac funcionó hacia las 15:35, sin bloqueos ni caídas de enlace en
+  los 15 minutos revisados.
+
+**Resultado provisional:** la actualización del iPhone funcionó en la primera
+prueba. Falta confirmar con envíos grandes y varios días de uso. **Causa raíz sin
+determinar**; si reaparece, seguir con los pasos 4 y 5.
